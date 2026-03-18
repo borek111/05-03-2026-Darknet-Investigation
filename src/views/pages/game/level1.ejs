@@ -1,0 +1,26 @@
+<div class="terminal-box">
+    <span class="level-badge">POZIOM 1 / 6 — ŁATWY</span>
+    <h1>> poziom1</h1>
+    
+
+    <div class="terminal-output">
+        <p>> SYGNAŁ ODEBRANY...</p>
+        <p>> ŹRÓDŁO: NIEZNANE</p>
+        <p>> TREŚĆ: [ZASZYFROWANA]</p>
+    </div>
+
+    <% if (error) { %>
+        <p class="msg-error">
+            <%= error %>
+        </p>
+        <% } %>
+
+            <form action="/game/level/1" method="POST">
+                <div class="form-group">
+                    <label>WPROWADŹ HASŁO DOSTĘPU</label>
+                    <input type="text" name="answer" placeholder="hasło..." autocomplete="off" required>
+                </div>
+                <button type="submit">&gt; KONTYNUUJ</button>
+            </form>
+</div>
+<!--cien -->

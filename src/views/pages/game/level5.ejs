@@ -1,0 +1,23 @@
+<div class="terminal-box">
+    <span class="level-badge">POZIOM 5 / 6 — ŚREDNIO-TRUDNY</span>
+    <h1>> poziom5</h1>
+
+    <div class="encoded-msg">
+        <span class="label">// SZYFR: NIEZNANY - NAZWA OPERACJI:</span>
+        QNEXARG
+    </div>
+
+    <% if (error) { %>
+        <p class="msg-error">
+            <%= error %>
+        </p>
+        <% } %>
+
+            <form action="/game/level/5" method="POST">
+                <div class="form-group">
+                    <label>WPROWADŹ ODSZYFROWANĄ NAZWĘ OPERACJI</label>
+                    <input type="text" name="answer" placeholder="odszyfrowane hasło..." autocomplete="off" required>
+                </div>
+               <button type="submit">&gt; KONTYNUUJ</button>
+            </form>
+</div>

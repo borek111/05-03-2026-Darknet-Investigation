@@ -1,0 +1,22 @@
+{
+  "name": "darknet-investigation-game",
+  "version": "1.0.0",
+  "description": "Notpron-style darknet investigation puzzle game",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "key": "node -e \"console.log(require('crypto').randomBytes(32).toString('hex'))\"",
+    "pepper": "node -e \"console.log(require('crypto').randomBytes(16).toString('hex'))\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "ejs": "^4.0.1",
+    "express": "^5.2.1",
+    "express-ejs-layouts": "^2.5.1",
+    "express-session": "^1.18.2"
+  }
+}

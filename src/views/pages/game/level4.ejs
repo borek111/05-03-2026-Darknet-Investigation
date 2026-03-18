@@ -1,0 +1,40 @@
+<div class="terminal-box">
+    <span class="level-badge">POZIOM 4 / 6 — ŚREDNI</span>
+    <h1>> poziom4</h1>
+
+    <div class="terminal-output">
+        <p>> Inicjalizacja systemu uwierzytelniania...</p>
+        <p>> Ładowanie modułów szyfrowania [OK]</p>
+        <p>> Sprawdzanie tokenu sesji...</p>
+        <p class="err">> BŁĄD: Token wygasł lub jest nieprawidłowy</p>
+        <p>> Proszę podać hasło ręcznie.</p>
+    </div>
+
+    <% if (error) { %>
+        <p class="msg-error">
+            <%= error %>
+        </p>
+        <% } %>
+
+            <form action="/game/level/4" method="POST">
+                <div class="form-group">
+                    <label>WPROWADŹ HASŁO DOSTĘPU</label>
+                    <input type="text" name="answer" placeholder="hasło..." autocomplete="off" required>
+                </div>
+              <button type="submit">&gt; KONTYNUUJ</button>
+            </form>
+</div>
+
+<script>
+    const authModule = {
+        version: '6.7',
+        status: 'locked',
+        init: function () { }
+    };
+
+    // TODO(dev): haslo awaryjne do testow to "widmo" - usunac przed produkcja. BARDZO WAŻNE!
+
+    document.addEventListener('DOMContentLoaded', () => {
+        authModule.init();
+    });
+</script>

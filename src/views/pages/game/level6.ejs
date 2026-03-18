@@ -1,0 +1,25 @@
+<div class="terminal-box">
+    <span class="level-badge">POZIOM 6 / 6 — TRUDNY</span>
+    <h1>> poziom6</h1>
+
+    <div class="terminal-output">
+        <p>> NODE: CORE_GATEWAY</p>
+        <p>> MODE: SILENT_AUTH</p>
+        <p>> STATUS: LOCKED</p>
+        <p>> PRÓBA ODCZYTU KLUCZA...</p>
+    </div>
+
+    <% if (error) { %>
+        <p class="msg-error">
+            <%= error %>
+        </p>
+        <% } %>
+
+            <form action="/game/level/6" method="POST">
+                <div class="form-group">
+                    <label>WPROWADŹ KLUCZ KOŃCOWY</label>
+                    <input type="text" name="answer" placeholder="klucz..." autocomplete="off" required>
+                </div>
+               <button type="submit">&gt; KONTYNUUJ</button>
+            </form>
+</div>

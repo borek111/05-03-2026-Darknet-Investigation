@@ -1,0 +1,23 @@
+<div class="terminal-box">
+    <span class="level-badge">POZIOM 3 / 6 — ŚREDNI</span>
+    <h1>> poziom3</h1>
+
+    <div class="encoded-msg">
+        <span class="label">// FORMAT: BASE64 - ODEBRANA WIADOMOŚĆ:</span>
+        YWdlbnQ=
+    </div>
+
+    <% if (error) { %>
+        <p class="msg-error">
+            <%= error %>
+        </p>
+        <% } %>
+
+            <form action="/game/level/3" method="POST">
+                <div class="form-group">
+                    <label>WPROWADŹ ZDEKODOWANE HASŁO</label>
+                    <input type="text" name="answer" placeholder="zdekodowana wiadomość..." autocomplete="off" required>
+                </div>
+                <button type="submit">&gt; KONTYNUUJ</button>
+            </form>
+</div>

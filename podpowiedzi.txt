@@ -1,0 +1,24 @@
+Poziom 1 (latwy)
+- To, co najcenniejsze, bywa przemilczane.
+- Patrz tam, gdzie przegladarka czyta kod, ale go nie wyswietla.
+
+Poziom 2 (latwy-sredni)
+- Nie wszystko, czego nie widac, znika.
+- Znajdz element, ktory istnieje w siatce, ale stapia sie z tlem.
+
+Poziom 3 (sredni)
+- Ten alfabet nie wyglada jak zwykle slowa.
+- Odczytaj wiadomosc narzedziem do dekodowania popularnego formatu web.
+
+Poziom 4 (sredni)
+- Logika strony zdradza wiecej niz sam ekran.
+- Sprawdz notatki zostawione przez kogos, kto "mial to posprzatac".
+
+Poziom 5 (srednio-trudny)
+- Litery sa poprawne, ale przesuniete.
+- Sprobuj symetrycznego przesuniecia o pol alfabetu.
+
+Poziom 6 (trudny)
+- Ostatni slad nie jest w HTML ani w JS.
+- Poszukaj danych, ktore przegladarka zapamietuje dla strony.
+
